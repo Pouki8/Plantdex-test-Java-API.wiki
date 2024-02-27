@@ -14,10 +14,11 @@ Dans POM
 		</dependency>
 ```
 
+l'adresse swagger =#REST DOC http://localhost:8080/swagger-ui/index.html#/
+
 Dans application.properties
 
 ```
-#REST DOC http://localhost:8080/swagger-ui/index.html#/
 springdoc.swagger-ui.operationsSorter=method
 springdoc.api-docs.path=/api-docs
 ```
