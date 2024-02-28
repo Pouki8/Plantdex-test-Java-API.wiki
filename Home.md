@@ -29,9 +29,15 @@ private final String id = UUID.randomUUID().toString();
 ```
 
 1- creer une base de données plantdex
+
 2- creer un projet spring boot avec les dependances data, mariadb web et lombok + devtools + manuellement dans pom le necessaire pour swagger
+
 3-  configurer le fichier application.properties comme il faut pour la partie sql et la partie swagger
+
 4- creer ses classes de model comme il faut pour jpa
+
 5- creer ses repos
+
 6- tester que les donnee sont bien sauvées dans SQL
+
 7- attaquer la partie controller
